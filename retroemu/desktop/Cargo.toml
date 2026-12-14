@@ -1,0 +1,8 @@
+[package]
+name = "desktop"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gb_core = { path = "../core" }
+sdl3 = { version = "0.23.0", features = ["build-from-source"] }

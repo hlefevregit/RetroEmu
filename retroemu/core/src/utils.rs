@@ -76,3 +76,6 @@ pub fn check_h_borrow_u8(lhs: u8, rhs: u8) -> bool {
 pub fn check_h_borrow_u16(lhs: u16, rhs: u16) -> bool {
     (lhs & 0xFFF).checked_sub(rhs & 0xFFF).is_none()
 }
+
+pub const SCREEN_WIDTH: usize = 160;
+pub const SCREEN_HEIGHT: usize = 144;

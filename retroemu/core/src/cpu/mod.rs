@@ -461,6 +461,8 @@ impl Cpu {
 		self.bus.write_ram(addr, val);
 	}
 
-
+	pub fn load_rom(&mut self, rom: &[u8]) {
+		unimplemented!();
+	}
 
 }
